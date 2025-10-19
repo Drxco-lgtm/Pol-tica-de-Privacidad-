@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad - VYPER TEAM</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- ESTILOS CSS DENTRO DEL HTML PARA QUE FUNCIONE 100% -->
+    <style>
+        /* --- PALETA DE COLORES Y ESTILOS BASE --- */
+        :root {
+            --card-bg-color: #1a1a2e;
+            --primary-color: #7b2ff7;
+            --secondary-color: #9d4edd;
+            --text-color: #e0e0e0;
+            --heading-color: #ffffff;
+            --border-color: #2a2a3e;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Arial', sans-serif;
+            /* --- FONDO MORADO OSCURO FIJO --- */
+            background-color: #120820;
+            color: var(--text-color);
+            line-height: 1.6;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        /* --- ESTA ES LA MAGIA DEL FONDO ESTILO 9Z --- */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            z-index: -1;
+            
+            /* 1. El degradado morado complejo */
+            background: linear-gradient(
+                to bottom,
+                #0f0f1a 0%,
+                #1a0f2e 40%,
+                #2d1b4e 70%,
+                #0f0f1a 100%
+            );
+
+            /* 2. La textura de ruido superpuesta */
+            background-image: 
+                url(https://www.transparenttextures.com/patterns/crissxcross.png),
+                linear-gradient(
+                    to bottom,
+                    #0f0f1a 0%,
+                    #1a0f2e 40%,
+                    #2d1b4e 70%,
+                    #0f0f1a 100%
+                );
+            background-blend-mode: overlay;
+            opacity: 0.5;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .content-wrapper {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* --- CONTENIDO PRINCIPAL --- */
+        .privacy-main {
+            padding: 60px 0;
+        }
+
+        .privacy-main h1 {
+            text-align: center;
+            color: var(--heading-color);
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        .privacy-content {
+            background-color: rgba(26, 26, 46, 0.7);
+            backdrop-filter: blur(5px);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 40px;
+        }
+
+        .privacy-content h2 {
+            color: var(--primary-color);
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 10px;
+        }
+
+        .privacy-content h2:first-of-type {
+            margin-top: 0;
+        }
+
+        .privacy-content p {
+            margin-bottom: 15px;
+        }
+
+        .privacy-content ul {
+            list-style: none;
+            padding-left: 20px;
+        }
+
+        .privacy-content li {
+            margin-bottom: 10px;
+            position: relative;
+        }
+
+        .privacy-content li::before {
+            content: '▸';
+            color: var(--secondary-color);
+            position: absolute;
+            left: -20px;
+        }
+        
+        .privacy-content strong {
+            color: var(--secondary-color);
+        }
+
+        /* --- FOOTER --- */
+        .main-footer {
+            background-color: rgba(26, 26, 46, 0.8);
+            backdrop-filter: blur(5px);
+            border-top: 1px solid var(--border-color);
+            padding: 30px 0;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .main-footer .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .social-links a {
+            color: var(--text-color);
+            font-size: 1.5rem;
+            margin: 0 10px;
+            transition: color 0.3s ease;
+        }
+
+        .social-links a:hover {
+            color: var(--primary-color);
+        }
+    </style>
+</head>
+<body>
+
+    <main class="privacy-main content-wrapper">
+        <div class="container">
+            <h1>Política de Privacidad – VYPER TEAM</h1>
+            
+            <div class="privacy-content">
+                <p><strong>Última actualización:</strong> Octubre 2025</p>
+                <p>En VYPER TEAM respetamos tu privacidad y protegemos los datos personales que compartes con nosotros.</p>
+
+                <h2>1. Datos que recopilamos</h2>
+                <p>Podemos solicitar información como:</p>
+                <ul>
+                    <li>Nombre o alias de jugador.</li>
+                    <li>Correo electrónico.</li>
+                    <li>Redes sociales o medios de contacto.</li>
+                    <li>Experiencia o datos relevantes para tu postulación.</li>
+                </ul>
+
+                <h2>2. Uso de la información</h2>
+                <p>La información recopilada se utiliza únicamente para:</p>
+                <ul>
+                    <li>Evaluar postulaciones al equipo.</li>
+                    <li>Mantener comunicación con miembros y solicitantes.</li>
+                    <li>Enviar avisos o actualizaciones relacionadas con VYPER TEAM.</li>
+                </ul>
+
+                <h2>3. Protección de los datos</h2>
+                <p>Implementamos medidas de seguridad para evitar accesos no autorizados, pérdida o alteración de datos. No compartimos tu información con terceros, excepto cuando lo exija la ley.</p>
+
+                <h2>4. Derechos del usuario</h2>
+                <p>Tienes derecho a acceder, corregir o eliminar tus datos personales en cualquier momento. Para ejercer estos derechos, escríbenos a:</p>
+                <p>📧 <a href="mailto:vyperteam0@gmail.com" style="color: var(--secondary-color);">vyperteam0@gmail.com</a></p>
+
+                <h2>5. Cambios en la política</h2>
+                <p>Podemos actualizar esta Política de Privacidad en cualquier momento. Las modificaciones se publicarán en esta misma página, indicando la fecha de la última actualización.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 VYPER TEAM. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="https://x.com/VYPERTEAM_X?t=DUYJ16vAASrjkIJkPAQzBA&s=09" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://discord.gg/vyper-team-963590130604572723" target="_blank"><i class="fab fa-discord"></i></a>
+                <a href="https://www.tiktok.com/@vyp.rey?_t=ZS-90VGkjh0Bkr&__r=1" target="_blank"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.instagram.com/vyperteam.oficial?igsh=dGpyNnVseXZ6aWZy" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
